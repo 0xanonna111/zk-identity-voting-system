@@ -1,0 +1,5 @@
+node_modules
+*.zkey
+*.vkey
+witness.wtns
+.env
